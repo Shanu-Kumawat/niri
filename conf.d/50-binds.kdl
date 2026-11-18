@@ -10,6 +10,8 @@ binds {
 
     Mod+Return hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty"; }
     Mod+D hotkey-overlay-title="Open the Launcher: noctalia" { spawn-sh "noctalia msg panel-toggle launcher"; }
+    Super+W hotkey-overlay-title="Open Firefox" { spawn "firefox"; }
+    Super+E hotkey-overlay-title="Open Files: nautilus" { spawn "nautilus"; }
     Ctrl+Alt+Mod+L hotkey-overlay-title="Lock the Screen: noctalia" { spawn-sh "noctalia msg session lock"; }
     Super+Alt+S allow-when-locked=true hotkey-overlay-title=null { spawn-sh "pkill orca || exec orca"; }
 
