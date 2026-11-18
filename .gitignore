@@ -1,0 +1,5 @@
+# Generated/editor files
+config.kdl.bak-*
+*.bak
+*.swp
+*~
