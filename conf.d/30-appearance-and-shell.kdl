@@ -1,0 +1,56 @@
+// Shell behavior, animations, and visual effects.
+
+spawn-at-startup "noctalia"
+
+hotkey-overlay {
+    // Show only actions that are actually bound in the overlay.
+    hide-not-bound
+}
+
+// Hide the cursor while typing and after a short idle period.
+cursor {
+    hide-when-typing
+    hide-after-inactive-ms 1500
+}
+
+animations {
+    // Snappy: faster window transitions, crisp synchronized springs.
+    window-open {
+        duration-ms 120
+        curve "ease-out-cubic"
+    }
+
+    window-close {
+        duration-ms 120
+        curve "ease-out-quad"
+    }
+
+    workspace-switch {
+        spring damping-ratio=1.0 stiffness=1200 epsilon=0.0001
+    }
+
+    horizontal-view-movement {
+        spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
+    }
+
+    window-movement {
+        spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
+    }
+
+    window-resize {
+        spring damping-ratio=1.0 stiffness=1000 epsilon=0.0001
+    }
+}
+
+// Global blur tuning. The rules enabling blur live in 40-rules.kdl.
+blur {
+    passes 2        // more passes = stronger blur (default: 3)
+    offset 3.0      // sample distance per pass (default: 3.0)
+    noise 0.03      // grain overlay (default: 0.02)
+    saturation 1.0  // color saturation boost (default: 1.5)
+}
+
+debug {
+    // Allows notification actions and window activation from Noctalia.
+    honor-xdg-activation-with-invalid-serial
+}
