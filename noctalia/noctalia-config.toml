@@ -1,0 +1,128 @@
+[backdrop]
+enabled = true
+
+[bar]
+order = [ "default" ]
+
+    [bar.default]
+    end = [ "audio_visualizer", "tray", "notifications", "network", "volume", "brightness", "battery", "session" ]
+    margin_ends = "0%"
+    radius = 0
+    start = [ "workspaces" ]
+
+[control_center]
+width = 850
+
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[location]
+address = "Prayagraj, India"
+
+[lockscreen_widgets]
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugins]
+enabled = [ "noctalia/wallhaven", "noctalia/screen_recorder", "noctalia/kaomoji" ]
+
+[shell]
+niri_overview_type_to_launch_enabled = true
+time_format = "{:%I:%M %p}"
+
+    [shell.screenshot]
+    directory = "/home/shanu/Pictures/Screenshots"
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Oxocarbon"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "ghostty" ]
+
+[wallpaper]
+directory = "/home/shanu/Pictures/Wallpapers"
+
+    [wallpaper.default]
+    path = "/home/shanu/Pictures/Wallpapers/walls/fogsmoke/a_foggy_forest_with_trees_04.jpg"
+
+    [wallpaper.last]
+    path = "/home/shanu/Pictures/Wallpapers/walls/fogsmoke/a_foggy_forest_with_trees_04.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/shanu/Pictures/Wallpapers/walls/fogsmoke/a_foggy_forest_with_trees_04.jpg"
+
+    [[wallpaper.favorite]]
+    path = "/home/shanu/Pictures/Wallpapers/walls/m-26.jp/a_whale_shark_with_people_on_it.jpg"
+
+[widget.audio_visualizer]
+bands = 20
+show_when_idle = true
+width = 100
+
+    [widget.audio_visualizer.actions]
+    left = "panel-toggle control-center media"
+    right = "media toggle"
+    scroll_down = "volume-down 5"
+    scroll_up = "volume-up 5"
+
+[widget.battery]
+glyph_position = "after"
+hide_when_plugged = true
+
+[widget.clock]
+format = "{:%I:%M %p}"
+
+[widget.network]
+glyph_position = "after"
+
+[widget.volume]
+glyph_position = "after"
+
+[widget.workspaces]
+show_labels = false
